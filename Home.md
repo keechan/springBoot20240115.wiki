@@ -1,4 +1,17 @@
-윈도우 톰캣에 배포할 경우 변경사항
+[devexpress 프레임웍 참고 사이트]
+http://guide.ustraframework.kro.kr/
+
+
+[윈도우 톰캣에 배포할 경우 변경사항]
+
+-환경 
+  C:\Program Files\Java\jdk-17
+  D:\apache-tomcat-10.1.13
+  Spring Tool Suite 4 
+   Version: 4.21.0.RELEASE
+   Build Id: 202312011804
+   Revision: 37b067849b907f022f6dabc8a04af38bbf291249
+
 
 C:\apache-tomcat-10.1.13\conf\server.xml
 ===============================================
